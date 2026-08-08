@@ -79,7 +79,7 @@ for(let i = 1; i < 10; i++){
   console.log(i, "i")
 }
   */
-
+/*
 const users = [
   {
     id: 0,
@@ -96,8 +96,12 @@ const users = [
 ];
 
 console.log(users.length);
+const userCopy = [];
 
 for (let i = 0; i < users.length; i++) {
   const user = users[i];
-  console.log(i);
+  user.id = user.id + 1;
+  userCopy.push({ ...user });
 }
+users;
+*/
