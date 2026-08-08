@@ -105,3 +105,15 @@ for (let i = 0; i < users.length; i++) {
 }
 users;
 */
+//==================================================
+//-----------------pyramides normal et pyramide inversée------------
+
+fonction pyramide(n) {
+  for (let i = 1; i <= n; i++) {
+    let ligne = "";
+    for (let j = 1; j <= i; j++) {
+      ligne += "*";
+    } 
+    console.log(ligne);
+  }
+}
