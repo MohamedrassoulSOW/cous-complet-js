@@ -107,7 +107,7 @@ users;
 */
 //==================================================
 //-----------------pyramides normal et pyramide inversée------------
-
+/*
 function afficherPyramide(taille, inverse = false) {
   if (inverse) {
     for (let ligne = taille; ligne >= 1; ligne--) {
@@ -123,3 +123,23 @@ function afficherPyramide(taille, inverse = false) {
 afficherPyramide(5);
 console.log("---");
 afficherPyramide(5, true);
+*/
+//-----------------pyramides normal et pyramide inversée------------
+function afficherPyramide(taille, rows, inverse) {
+  let result = "";
+  if (!inverse) {
+    for (let i = 1; i <= rows; i++) {
+      result += " ".repeat(taille - i);
+      result += taille.repeat(2 * i - 1);
+      result += "\n";
+    }
+  } else {
+    for (let i = rows; i >= 1; i--) {
+      result += " ".repeat(taille - i);
+      result += taille.repeat(2 * i - 1);
+      result += "\n";
+    }
+  }
+  return result;
+}
+console.log(afficherPyramide("o", 5, false));
