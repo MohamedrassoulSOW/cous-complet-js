@@ -108,12 +108,18 @@ users;
 //==================================================
 //-----------------pyramides normal et pyramide inversée------------
 
-fonction pyramide(n) {
-  for (let i = 1; i <= n; i++) {
-    let ligne = "";
-    for (let j = 1; j <= i; j++) {
-      ligne += "*";
-    } 
-    console.log(ligne);
+function afficherPyramide(taille, inverse = false) {
+  if (inverse) {
+    for (let ligne = taille; ligne >= 1; ligne--) {
+      console.log(" ".repeat(taille - ligne) + "*".repeat(ligne));
+    }
+  } else {
+    for (let ligne = 1; ligne <= taille; ligne++) {
+      console.log(" ".repeat(taille - ligne) + "*".repeat(ligne));
+    }
   }
 }
+
+afficherPyramide(5);
+console.log("---");
+afficherPyramide(5, true);
